@@ -1,0 +1,9 @@
+ROOT0-DLW-CHAIN-v1
+index : 1638
+slug  : giuseppe-peano
+seal  : b2b1de65c36393d0b78b500c51553b04181f7277e20e2ccf12e54885ffa29f8f
+prev  : 655d016bf460d020e514af4899f7c76b5b15745103f0bd800091c2ac5e6bbcab
+link  : 9de590d0e69b0a339865911601db9c3b2cfdd0f2545dbb6ba190a385fada2a22
+head  : cd2bcb4b407612a307a9d489ac4e2d9b910879defc2b4bd59666ab1e30f8e2b3
+
+— the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
